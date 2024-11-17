@@ -76,3 +76,70 @@ rarity: legendary
 ```
 
 **NOTE: This won't add a line in your lore! Use the rarity placeholder for that. See more here.**
+
+# Stats
+Add stats from SkRPG.
+
+```yaml
+stats:
+  - "speed:10"
+  - "lifesteal:4"
+```
+
+You can use **hide-stat-lore** to hide the stats in the lore. You can show them manually with the stat placeholder. See more here.
+
+```yaml
+hide-stat-lore: true
+`````
+
+# Enchantments
+Apply vanilla enchantments to your item.
+
+```yaml
+  - "sharpness:4"
+  - "efficiency:2"
+```
+
+# Permission
+Configure a permission to use your item.
+
+```yaml
+permission: permission.test
+```
+
+# Attributes
+Apply attributes in your item. See more [here](https://minecraft.wiki/w/Attribute).
+You can add as many attributes as you want.
+
+```yaml
+attributes:
+  1:
+    name: "minecraft:attack_speed"
+    operation: add_value
+    amount: 10
+    slot: any
+    show-in-tooltip: true
+  2:
+    name: "minecraft:attack_damage"
+    operation: add_value
+    amount: 10
+    slot: any
+    show-in-tooltip: true  
+```
+
+# Custom NBT tags
+Store your custom NBT tags.
+You can add as many tags as you want
+**Available types**: STRING, FLOAT, BYTE, LONG, SHORT, INTEGER
+
+```yaml
+custom-nbt:
+  1:
+    name: my-tag
+    type: STRING
+    value: "hey"
+  2:
+    name: cool-tag
+    type: INTEGER
+    value: 8
+```
