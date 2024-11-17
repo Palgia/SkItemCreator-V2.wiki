@@ -51,3 +51,12 @@ You can use placeholders. See more here.
 ```yaml
 name: "{placeholder:papi:oraxen_heart} &cLove sword"
 ```
+
+# Lore
+```yaml
+lore:
+  - "&fLine 1"
+  - "<#f60e57>Hex line"
+  - "{placeholder:rarity:legendary}"
+```
+For placeholders, see more here.
