@@ -4,8 +4,22 @@ SkItemCreatorV2 is a skript for creating your custom items with endless possibil
 
 This is an upgrade from SkItemCreator V1.
 
-This Skript can be used with: **AdvancedEnchantments**, **ItemsAdder**, **MythicMobs**, **Oraxen**, **PlaceholderAPI**.  
-My other Skript **SkRPG** will provide rpg stats and mana mechanics if installed.
+## ✅ What's new?
+* More plugin compatibility (Oraxen, PlaceholderAPI...)
+* Works with 1.21.3+ and newer versions of SkBee
+* Optimized and simplified code
+* Benefits from most item components added in Minecraft 1.21+
+
+## ⛔ What's missing?
+Some features from V1 are missing for now such as conditions, mana-cost etc. These features will come back soon.
+lore-layout has been deleted because it was quite buggy. Instead, you have a new system of placeholders (see wiki).
+
+## 🧲 Compatible plugins
+* ItemsAdder
+* Oraxen
+* Crucible
+* MythicMobs
+* PlaceholderAPI
 
 ## 🍸 **Features**
 * Create custom items (Items from ItemsAdder, Oraxen etc. can be used)
