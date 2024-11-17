@@ -32,4 +32,11 @@ You can code your armor set with your own skripts by using events from SkItemCre
 [skitemcreator[ ]]armor[ ]set equip:
 ```
 
+Example:
+
+```yaml
+on armor set equip:
+    broadcast "%event-player% has equipped the armor set %event-string%
+```
+
 
