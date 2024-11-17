@@ -18,4 +18,4 @@ The main command of SkItemCreatorV2 is **/skitemcreator**.
 
 With /**skic import <id>** you can import the item you hold in your hand. Your item will appear in the GUI.  
 
-Use **/skic gui imported** to show all imported items only. Please not that custom crafts don't work with imported items.
+Use **/skic gui imported** to show all imported items only. Please note that custom crafts don't work with imported items.
