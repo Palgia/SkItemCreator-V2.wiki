@@ -6,7 +6,7 @@ Create a .yml file in plugins/SkItemCreator/items (example: myitem.yml)
 Set the options you want to use in your .yml file and do /skic reload [filename] (example: /skic reload myitem)
 Done!
 
-An item **template.yml** is added by default with ALL possible options available. Useful for copy/pasting!
+An item **all-options-here.yml** is added by default with ALL possible options available. Useful for copy/pasting!
 
 # Item type
 
@@ -15,4 +15,25 @@ Define the type and the value of your item.
 Available types:
 | Types   | Description                       |
 |-----------|-----------------------------|
+| VANILLA | An item from Minecraft |
 | ITEMSADDER | An item ID from ItemsAdder |
+| ORAXEN | An item ID from Oraxen |
+| MYTHICMOBS or CRUCIBLE | An item ID from MythicMobs |
+| VARIABLE | A variable from Skript |
+
+Examples:
+``` yaml
+item:
+  type: VANILLA
+  value: IRON_INGOT
+```
+``` yaml
+item:
+  type: VARIABLE
+  value: my-skript-variable.test
+```
+``` yaml
+item:
+  type: ORAXEN
+  value: blood_sword
+```
