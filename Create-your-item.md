@@ -68,3 +68,11 @@ You can use the API too to get the category of an item.
 ```yaml
 item-category: swords
 ```
+
+# Rarity
+Create your own rarities in config.yml and apply it with this:
+```yaml
+rarity: legendary
+```
+
+**NOTE: This won't add a line in your lore! Use the rarity placeholder for that. See more here.**
