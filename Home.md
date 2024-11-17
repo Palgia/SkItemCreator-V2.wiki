@@ -4,8 +4,8 @@ SkItemCreatorV2 is a skript for creating your custom items with endless possibil
 
 This is an upgrade from SkItemCreator V1.
 
-**SkBee, Skript-yaml and Skript-reflect must be installed!**
-**Only works with Minecraft version 1.21.3 and higher!**
+⚠ **SkBee, Skript-yaml and Skript-reflect must be installed!**  
+⚠ **Only works with Minecraft version 1.21.3 and higher!**  
 
 ## 🍸 **Features**
 * Create custom items (Items from ItemsAdder, Oraxen etc. can be used)
