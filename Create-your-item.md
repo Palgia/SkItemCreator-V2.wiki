@@ -60,3 +60,11 @@ lore:
   - "{placeholder:rarity:legendary}"
 ```
 For placeholders, see more here.
+
+# Item category
+Useful for sorting your items. You can search for specific categories with /skic gui category <category>.
+You can use the API too to get the category of an item.
+
+```yaml
+item-category: swords
+```
