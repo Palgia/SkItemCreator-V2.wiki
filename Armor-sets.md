@@ -39,4 +39,15 @@ on armor set equip:
     broadcast "%event-player% has equipped the armor set %event-string%
 ```
 
+## On armor set unequip
+```yaml
+[skitemcreator[ ]]armor[ ]set unequip:
+```
+
+Example:
+
+```yaml
+on armor set unequip:
+    broadcast "%event-player% has unequipped the armor set %event-string%
+```
 
