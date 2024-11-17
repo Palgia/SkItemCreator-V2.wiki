@@ -37,3 +37,17 @@ item:
   type: ORAXEN
   value: blood_sword
 ```
+
+# Custom name
+```yaml
+name: "&aMy item"
+```
+This value supports hex colors.
+```yaml
+name: "<#f60e57>My item"
+```
+
+You can use placeholders. See more here.
+```yaml
+name: "{placeholder:papi:oraxen_heart} &cLove sword"
+```
