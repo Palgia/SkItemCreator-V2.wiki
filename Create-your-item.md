@@ -86,6 +86,14 @@ stats:
   - "lifesteal:4"
 ```
 
+You can add ranged stats too.
+
+```yaml
+stats:
+  - "speed:10~14"
+```
+Use the API or use /skic randomgen <id> to get an item with randomized stats amounts.
+
 You can use **hide-stat-lore** to hide the stats in the lore. You can show them manually with the stat placeholder. See more here.
 
 ```yaml
