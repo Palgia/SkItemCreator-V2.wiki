@@ -249,3 +249,121 @@ stored-enchantments:
     name: "minecraft:soul_speed"
     level: 1
 ```
+
+# Food
+Add a food behavior to your item. It will be consumable with a custom nutrition and saturation amount.
+
+```yaml
+food:
+  nutrition: 5
+  saturation: 3
+  can-always-eat: true
+```
+
+# Tool
+Add a tool behavior to your item.
+You can add as many rules as you want.
+
+```yaml
+tool:
+  max-stack-size: 1
+  max-damage: 300
+  damage: 0
+  default-mining-speed: 2
+  damage-per-block: 1
+  rules:
+    1:
+      blocks:
+        - "minecraft:dirt"
+        - "minecraft:stone"
+      correct-for-drops: true
+      speed: 0.1
+```
+
+# Potion
+Customize your potion.
+You can add as many effects as you want.
+
+```yaml
+potion:
+  id: "minecraft:weakness"
+  custom-color: 7709596
+  effects:
+    1:
+      id: "minecraft:jump_boost"
+      amplifier: 1
+      duration: 120
+      ambient: false
+      show_particles: true
+      show_icon: false
+```
+
+# Equippable
+Define an equippable slot for your item, with other options.  
+**slot** must be defined. Everything else is optional.
+
+```yaml
+equippable:
+  slot: head
+  equip-sound: entity.zombie.hurt
+  model: "minecraft:diamond_leggings"
+  dispensable: true
+  swappable: true
+  damage-on-hurt: true
+  camera-overlay: "minecraft:block/glass"
+```
+
+# Disable behaviors
+Disable certain behaviors when using your item.
+
+```yaml
+disabled-behaviors:
+  - DAMAGE
+  - DROP_ON_DEATH
+  - SHOOT
+  - CONSUME
+```
+
+**All values**: DROP, DAMAGE, DROP_ON_DEATH, SHOOT, LEFT_CLICK, RIGHT_CLICK, PICKUP, MOB_PICKUP, CONSUME  
+_(DROP_ON_DEATH will keep your item in your inventory after death.)_
+
+# Advanced enchantments
+Apply enchants from Advanced Enchantments.
+
+```yaml
+advanced-enchants:
+  - "archer:2"
+  - "bleed:1"
+```
+
+# Skript effects
+Add skript code that will be triggered depending on which event your define.
+
+```yaml
+skript:
+  1:
+    #In ticks
+    cooldown: 10
+    #Events can be RIGHT_CLICK, LEFT_CLICK, CONSUME, SHOOT, ATTACK
+    event: LEFT_CLICK
+    #Code to execute
+    execute:
+      - broadcast "&bHello!"
+      - wait 2 seconds
+      - myfunction()
+```
+
+**All events**: RIGHT_CLICK, LEFT_CLICK, CONSUME, SHOOT, ATTACK _(more soon)_
+
+# MythicMobs skills
+Execute skills from mythicmobs.
+
+```yaml
+mythic-skills:
+  1:
+    #Events can be RIGHT_CLICK, LEFT_CLICK, CONSUME, SHOOT, ATTACK
+    event: LEFT_CLICK
+    skill: my-cool-skill
+```
+
+**All events**: RIGHT_CLICK, LEFT_CLICK, CONSUME, SHOOT, ATTACK _(more soon)_
