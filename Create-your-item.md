@@ -129,7 +129,7 @@ attributes:
 
 # Custom NBT tags
 Store your custom NBT tags.
-You can add as many tags as you want
+You can add as many tags as you want  
 **Available types**: STRING, FLOAT, BYTE, LONG, SHORT, INTEGER
 
 ```yaml
