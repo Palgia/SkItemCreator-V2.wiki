@@ -17,3 +17,21 @@ SkItemCreator V2 features a brand new placeholder system for your item's lores a
 
 # Examples
 
+```yaml
+item:
+  type: VANILLA
+  value: IRON_SWORD
+
+name: "&3Critical Dagger"
+
+lore:
+  - "&fA dagger made of an"
+  - "&fenchanted steel."
+  - ""
+  - "{placeholder:stat:crit_chance}"
+  - ""
+  - "{placeholder:rarity:common}"
+
+stats:
+  - "crit_chance:8"
+
