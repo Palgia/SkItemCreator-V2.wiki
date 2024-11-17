@@ -1,0 +1,35 @@
+# Default file
+You can create your own armor sets in **armor-sets.yml.**
+
+Default file can be found below, with an example for the leprechaun armor set.
+
+```yaml
+armor-sets:
+  leprechaun:
+    items:
+      helmet: leprechaun-helmet
+      chestplate: leprechaun-chestplate
+      leggings: leprechaun-leggings
+      boots: leprechaun-boots
+    equip-message: "&a&lLeprechaun armor &eis now active!"
+    equip-sound:
+      value: entity.villager.trade
+      pitch: 2
+      volume: 1
+    skript:
+      on-equip:
+        - "apply infinite speed to player"
+      on-unequip:
+        - "remove speed from player"      
+```
+
+# Events
+
+You can code your armor set with your own skripts by using events from SkItemCreatorV2.
+
+## On armor set equip
+```yaml
+[skitemcreator[ ]]armor[ ]set equip:
+```
+
+
