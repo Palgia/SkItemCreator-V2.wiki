@@ -12,7 +12,7 @@ This is an upgrade from SkItemCreator V1.
 
 ## ⛔ What's missing?
 Some features from V1 are missing for now such as conditions, mana-cost etc. These features will come back soon.
-lore-layout has been deleted because it was quite buggy. Instead, you have a new system of placeholders (see wiki).
+lore-layout has been deleted because it was quite buggy. Instead, you have a new system of placeholders (see wiki) to organize your lore.
 
 ## 🧲 Compatible plugins
 * ItemsAdder
