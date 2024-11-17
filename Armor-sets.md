@@ -45,9 +45,22 @@ on armor set equip:
 ```
 
 Example:
-
 ```yaml
 on armor set unequip:
     broadcast "%event-player% has unequipped the armor set %event-string%
 ```
 
+# Expressions
+
+## Current armor set
+Returns the current equipped armor set of a player
+```yaml
+[skitemcreator[ ]]armor set of %player%
+```
+
+Example:
+```yaml
+on damage of player:
+    if armor set of attacker is "berserker":
+        add 2 to damage
+```
