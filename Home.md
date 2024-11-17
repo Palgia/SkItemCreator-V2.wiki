@@ -39,3 +39,4 @@ lore-layout has been deleted because it was quite buggy. Instead, you have a new
 * Compatibility with MMOItems and MMOCore
 * Compatibility with EcoEnchants
 * Add old features from V1 (conditions, mana-cost...)
+* More item components (few are missing)
