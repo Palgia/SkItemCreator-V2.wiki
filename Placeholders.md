@@ -12,7 +12,7 @@ SkItemCreator V2 features a brand new placeholder system for your item's lores a
 |-----------|-----------|-----------|
 | rarity | Shows your item's rarity. | ``` {placeholder:rarity:legendary} ``` |
 | stat | Shows a stat. Needs to be applied in stats option. | ``` {placeholder:stat:speed} ``` |
-| Var | Returns a skript variable. | ``` {placeholder:var:my-skript-variable} ``` |
+| var | Returns a skript variable. | ``` {placeholder:var:my-skript-variable} ``` |
 | papi | Returns a global PlaceholderAPI placeholder. | ``` {placeholder:papi:oraxen_heart} ``` |
 
 # Examples
