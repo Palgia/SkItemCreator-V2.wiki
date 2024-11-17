@@ -193,3 +193,59 @@ unbreakable:
   value: true
   show-in-tooltip: false
 ```
+
+# Repair cost
+```yaml
+repair-cost: 10
+```
+
+# Use cooldown
+Apply a cooldown and define a group. By defining a group, its cooldown is shared with all items that has the same group.
+```yaml
+use-cooldown:
+  seconds: 5
+  group: "custom_group"
+```
+
+# Item model
+The resource location of the item, which references model /assets/<namespace>/models/item/<id>.
+
+```yaml
+item-model: "my-pack:mythril-sword"
+```
+
+# Tooltip style
+The resource location of the custom sprites for the tooltip background and frame which references textures /assets/<namespace>/textures/gui/sprites/tooltip/<id>_background and /assets/<namespace>/textures/gui/sprites/tooltip/<id>_frame.
+
+``` yaml
+tooltip-style: "my_tooltip"
+```
+
+# Max damage
+Define max durability of your item.
+
+```yaml
+max-damage: 20
+```
+
+# Recipes
+Only works with KNOWLEDGE_BOOK item. Define recipes that will be unlocked by right-clicking with your book.
+
+```yaml
+recipes:
+  - "minecraft:diamond_sword"
+  - "minecraft:redstone_lamp"
+```
+
+# Stored enchantments
+Only works with ENCHANTED_BOOK item. Define stored enchantments.
+You can add as many enchants as you want.  
+```yaml
+stored-enchantments:
+  1:
+    name: "minecraft:density"
+    level: 2
+  2:
+    name: "minecraft:soul_speed"
+    level: 1
+```
