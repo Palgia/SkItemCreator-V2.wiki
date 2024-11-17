@@ -143,3 +143,53 @@ custom-nbt:
     type: INTEGER
     value: 8
 ```
+
+# Skull skin
+Apply a custom skin for your PLAYER_HEAD item.
+
+```yaml
+skull-skin: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDJhZTVkNzI4ZjkyYjc5ZDM1MTBiN2E4NDA3MTBlOThmNTYyY2IxZWRlMmQwZTkwMjdiYTYwZDllN2QyMzMyNiJ9fX0=
+```
+
+# Trim
+```yaml
+trim:
+  pattern: VEX
+  material: DIAMOND
+```
+
+# Color
+Dye your item with a decimal color. Pick decimal colors [here](https://minecraft.wiki/w/Data_component_format#dyed_color).
+```yaml
+color: 
+  decimal: 3117179
+  show-in-tooltip: false
+```
+
+# Glint
+Add a glint effect, or remove it.
+```yaml
+glint: true
+```
+
+# Hide tooltip
+```
+hide-tooltip: true
+```
+
+# Hide additional tooltip
+```yaml
+hide-additional-tooltip: true
+```
+
+# Max stack size
+```yaml
+max-stack-size: 10
+```
+
+# Unbreakable
+```yaml
+unbreakable:
+  value: true
+  show-in-tooltip: false
+```
