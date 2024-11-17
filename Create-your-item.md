@@ -1,4 +1,4 @@
-# Basics
+# Get started
 
 It's pretty simple.
 
