@@ -47,7 +47,7 @@ This value supports hex colors.
 name: "<#f60e57>My item"
 ```
 
-You can use placeholders. See more here.
+You can use placeholders. See more [here](https://github.com/Palgia/SkItemCreator-V2/wiki/Placeholders).
 ```yaml
 name: "{placeholder:papi:oraxen_heart} &cLove sword"
 ```
@@ -59,7 +59,7 @@ lore:
   - "<#f60e57>Hex line"
   - "{placeholder:rarity:legendary}"
 ```
-For placeholders, see more here.
+For placeholders, see more [here](https://github.com/Palgia/SkItemCreator-V2/wiki/Placeholders).
 
 # Item category
 Useful for sorting your items. You can search for specific categories with /skic gui category <category>.
