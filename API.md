@@ -5,50 +5,83 @@ SkItemCreatorV2 features a complete API to use in your Skripts!
 All functions can be found in **functions.sk** inside SkItemCreatorV2's folder.
 
 
-# Get ID of an item
+## Get ID of an item
 ```
 SKICInternalNameOfItem(i: item)
 ```
 Returns the SkItemCreator ID of an item.
 
-# Get the item category
+## Get the item category
 ```
 SKICItemCategoryFromID(id: string)
 ```
 Returns the item-category of the provided item's ID.
 
-# Get an item from an ID
+## Get an item from an ID
 ```
 SKICGetItemFromID(id: string)
 ```
 Returns the item from the given ID.
 
-# Import an item
+## Import an item
 ```
 SKICImportItem(i: item, id: string)
 ```
 Register an item inside the admin GUI. Set ID to the ID you want to set for your item.
 
-# Get all items in a category
+## Get all items in a category
 ```
 SKICAllItemsOfCategory(category: string)
 ```
-Returns all items inside the given category.
+Returns all items IDs inside the given category.
 
-# Remove an imported item
+## Remove an imported item
 ```
 SKICRemoveImportedItem(id: string)
 ```
 Removes an imported item.
 
-# Get rarity
+## Get rarity
 ```
 SKICGetRarity(i: item)
 ```
 Returns the rarity of the given item.
 
-# Random generate an item
+## Random generate an item
 ```
 SKICRandomGenerate(itemid: string)
 ```
-Returns an item with random generated stats (Needs SkRPG)
+Returns an item with random generated stats (Needs SkRPG).
+
+## Get permission
+```
+SKICGetPermission(i: item)
+```
+Get the permission associated with the item.
+
+# API Examples
+
+```yaml
+command /getitem <string>:
+    trigger:
+        give SKICGetItemFromID(arg 1) to player
+```
+
+```yaml
+on load:
+    set {_item} to iron ingot of sharpness 2 named "&e&lCustom Ingot"
+    SKICImportItem({_item}, "custom_ingot")
+```
+
+```yaml
+command /getswords:
+    trigger:
+        open chest inventory with 6 rows named "&8&lMy Swords"
+        
+        set {_l} to 1
+
+        loop SKICAllItemsOfCategory("swords"):
+            set {_item} to SKICGetItemFromID(loop-value)
+            set slot {_l} of player's current inventory to {_item}
+            add 1 to {_l}
+```
