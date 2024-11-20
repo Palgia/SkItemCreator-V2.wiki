@@ -30,10 +30,10 @@ After choosing your placeholder type, just write its name in ```placeholder:```
 For **Skript variables**, write it without { and }.
 For **placeholders from PlaceholderAPI**, write it without %.
 
-#### Examples:
+#### Examples
 ```yaml
 conditions:
-  player_:
+  player-food:
     lore-display: "&4◆ &aFood level &crequired: &f{value}"
     check:
       placeholder-type: PAPI-PLAYER
@@ -42,7 +42,7 @@ conditions:
 
 ```yaml
 conditions:
-  player_:
+  custom-money:
     lore-display: "&4◆ &aCustom money &crequired: &f{value}"
     check:
       placeholder-type: VARIABLE
@@ -50,3 +50,26 @@ conditions:
 ```
 
 For variables, you can use **{uuid}** as a placeholder for the player's uuid and **{player}** for the player's name.
+
+## Use your condition
+
+After creating your condition, you can use it in every item configuration.
+
+```
+conditions:
+  <condition name>:
+    message: <message to send when the condition is not met>
+    comparator: <type of comparator>
+    value: <value>
+```
+
+### Comparators
+Use a comparator to compare your condition to a value.  
+
+| Comparators   | Description                       |
+|-----------|-----------------------------|
+| = | Equals |
+| >= | Greater than or equal to |
+| > | Greater than |
+| <= | Smaller than or equal to |
+| < | Smaller than |
