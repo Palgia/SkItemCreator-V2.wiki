@@ -26,9 +26,9 @@ There is 3 placeholder types.
 | PAPI-PLAYER | A player placeholder from PlaceholderAPI |
 | VARIABLE | A Skript variable |
 
-After choosing your placeholder type, just write its name in ```placeholder:```
-For **Skript variables**, write it without { and }.
-For **placeholders from PlaceholderAPI**, write it without %.
+After choosing your placeholder type, just write its name in ```placeholder:```   
+For **Skript variables**, write it without { and }.   
+For **placeholders from PlaceholderAPI**, write it without %.   
 
 #### Examples
 ```yaml
