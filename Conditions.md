@@ -50,12 +50,13 @@ conditions:
 ```
 
 For variables, you can use **{uuid}** as a placeholder for the player's uuid and **{player}** for the player's name.
+For lore-display, you can use **{value}** as a placeholder for the condition's value.
 
 ## Use your condition
 
 After creating your condition, you can use it in every item configuration.
 
-```
+```yaml
 conditions:
   <condition name>:
     message: <message to send when the condition is not met>
@@ -73,3 +74,33 @@ Use a comparator to compare your condition to a value.
 | > | Greater than |
 | <= | Smaller than or equal to |
 | < | Smaller than |
+
+And for **value** simply define the condition. Can be a string, a boolean, anything!
+
+### Examples
+
+For this example, we will use the **player-food** condition we made before.
+
+```yaml
+conditions:
+  player-food:
+    message: "&cYour hunger bar must be greater than or equal to &e{value} &c!"
+    comparator: ">="
+    value: 5
+```
+
+Now our condition works! 
+
+### Lore display
+
+Remember the **lore-display** option for conditions. We can use it with our lore placeholders!
+
+Example:
+```yaml
+lore:
+  - ""
+  - "{placeholder:condition:player-food}"
+  - ""
+```
+
+Learn more about placeholders for items lores and names [here](https://github.com/Palgia/SkItemCreator-V2/wiki/Placeholders).
