@@ -375,3 +375,17 @@ mythic-skills:
 ```
 
 **All events**: RIGHT_CLICK, LEFT_CLICK, CONSUME, SHOOT, ATTACK _(more soon)_
+
+# Custom damage
+Allows you to set a fixed damage amount or a range between two values.
+
+```yaml
+custom-damage: 20
+```
+
+```yaml
+custom-damage: 30~60
+```
+
+You can display your custom damage in a lore with its placeholder. See more [here](https://github.com/Palgia/SkItemCreator-V2/wiki/Placeholders).
+You can change how custom damage is displayed in **config.yml**.
