@@ -14,6 +14,7 @@ SkItemCreator V2 features a brand new placeholder system for your item's lores a
 | stat | Shows a stat. Needs to be applied in stats option. | ``` {placeholder:stat:speed} ``` |
 | var | Returns a skript variable. | ``` {placeholder:var:my-skript-variable} ``` |
 | papi | Returns a global PlaceholderAPI placeholder. | ``` {placeholder:papi:oraxen_heart} ``` |
+| condition | Returns the lore display of a condition | ``` {placeholder:condition:my-condition} ``` |
 
 # Examples
 
