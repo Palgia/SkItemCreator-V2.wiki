@@ -27,8 +27,8 @@ There is 3 placeholder types.
 | VARIABLE | A Skript variable |
 
 After choosing your placeholder type, just write its name in ```placeholder:```   
-For **Skript variables**, write it without { and }.   
-For **placeholders from PlaceholderAPI**, write it without %.   
+⚠ For **Skript variables**, write it without { and }.   
+⚠ For **placeholders from PlaceholderAPI**, write it without %.   
 
 #### Examples
 ```yaml
@@ -49,8 +49,8 @@ conditions:
       placeholder: "custom-money::{uuid}"
 ```
 
-For variables, you can use **{uuid}** as a placeholder for the player's uuid and **{player}** for the player's name.
-For lore-display, you can use **{value}** as a placeholder for the condition's value.
+⚠ For variables, you can use **{uuid}** as a placeholder for the player's uuid and **{player}** for the player's name.
+⚠ For lore-display, you can use **{value}** as a placeholder for the condition's value.
 
 ## Use your condition
 
@@ -88,7 +88,7 @@ conditions:
     comparator: ">="
     value: 5
 ```
-You can use **{value}** as a placeholder for your condition's value.  
+⚠ You can use **{value}** as a placeholder for your condition's value.  
 
 Now our condition works! 
 
