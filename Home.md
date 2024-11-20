@@ -28,8 +28,8 @@ This is an upgrade from SkItemCreator V1.
 * Benefits from most item components added in Minecraft 1.21+
 
 ## ⛔ What's missing from V1?
-Some features from V1 are missing for now such as conditions, mana-cost etc. These features will come back soon.
-lore-layout has been deleted because it was quite buggy. Instead, you have a new system of placeholders (see wiki) to organize your lore.
+Some features from V1 are missing for now such as mana cost. These features will come back soon.
+lore-layout has been deleted because it was quite buggy. Instead, you have a new system of placeholders (see [here](https://github.com/Palgia/SkItemCreator-V2/wiki/Placeholders)) to organize your lore.
 
 ## 🧲 Compatible plugins
 * ItemsAdder
