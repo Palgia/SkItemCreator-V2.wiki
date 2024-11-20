@@ -15,6 +15,7 @@ This is an upgrade from SkItemCreator V1.
 * Vanilla enchantments or custom enchantments from AdvancedEnchantments
 * Rarity system
 * Armor sets
+* Custom conditions
 * Custom crafts
 * Fully customizable
 * Full API
