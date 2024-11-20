@@ -15,7 +15,7 @@ SkItemCreator V2 features a brand new placeholder system for your item's lores a
 | var | Returns a skript variable. | ``` {placeholder:var:my-skript-variable} ``` |
 | papi | Returns a global PlaceholderAPI placeholder. | ``` {placeholder:papi:oraxen_heart} ``` |
 | condition | Returns the lore display of a condition. See more [here](https://github.com/Palgia/SkItemCreator-V2/wiki/Conditions). | ``` {placeholder:condition:my-condition} ``` |
-| custom-damage | Returns the lore display of your custom damage. See more [here](| condition | Returns the lore display of a condition | ``` {placeholder:condition:my-condition} ``` |). | ``` {placeholder:custom-damage} ``` |
+| custom-damage | Returns the lore display of your custom damage. See more [here](https://github.com/Palgia/SkItemCreator-V2/wiki/Conditions). | ``` {placeholder:custom-damage} ``` |
 
 # Examples
 
