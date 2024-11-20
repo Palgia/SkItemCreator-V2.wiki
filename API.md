@@ -59,6 +59,14 @@ SKICGetPermission(i: item)
 ```
 Get the permission associated with the item.
 
+## If the conditions are met
+Checks if an item can be used by the player. If your items has conditions, this function will check if they are met.   
+Returns true (can be used) or false.
+```yaml
+SKICCheckConditions(p: player, i: item)
+```
+
+
 # API Examples
 
 ```yaml
