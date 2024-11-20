@@ -10,8 +10,8 @@ SkItemCreator V2 features a brand new placeholder system for your item's lores a
 
 | Type   | Description | Example |
 |-----------|-----------|-----------|
-| rarity | Shows your item's rarity. | ``` {placeholder:rarity:legendary} ``` |
-| stat | Shows a stat. Needs to be applied in stats option. | ``` {placeholder:stat:speed} ``` |
+| rarity | Shows your item's rarity. See more [here](https://github.com/Palgia/SkItemCreator-V2/wiki/Create-your-item#rarity). | ``` {placeholder:rarity:legendary} ``` |
+| stat | Shows a stat. Needs to be applied in stats option. See more [here](https://github.com/Palgia/SkItemCreator-V2/wiki/Create-your-item#rarity). | ``` {placeholder:stat:speed} ``` |
 | var | Returns a skript variable. | ``` {placeholder:var:my-skript-variable} ``` |
 | papi | Returns a global PlaceholderAPI placeholder. | ``` {placeholder:papi:oraxen_heart} ``` |
 | condition | Returns the lore display of a condition. See more [here](https://github.com/Palgia/SkItemCreator-V2/wiki/Conditions). | ``` {placeholder:condition:my-condition} ``` |
