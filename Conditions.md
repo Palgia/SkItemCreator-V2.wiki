@@ -25,3 +25,28 @@ There is 3 placeholder types.
 | PAPI-GLOBAL | A global placeholder from PlaceholderAPI |
 | PAPI-PLAYER | A player placeholder from PlaceholderAPI |
 | VARIABLE | A Skript variable |
+
+After choosing your placeholder type, just write its name in ```placeholder:```
+For **Skript variables**, write it without { and }.
+For **placeholders from PlaceholderAPI**, write it without %.
+
+#### Examples:
+```yaml
+conditions:
+  player_:
+    lore-display: "&4◆ &aFood level &crequired: &f{value}"
+    check:
+      placeholder-type: PAPI-PLAYER
+      placeholder: "player_food_level"
+```
+
+```yaml
+conditions:
+  player_:
+    lore-display: "&4◆ &aCustom money &crequired: &f{value}"
+    check:
+      placeholder-type: VARIABLE
+      placeholder: "custom-money::{uuid}"
+```
+
+For variables, you can use **{uuid}** as a placeholder for the player's uuid and **{player}** for the player's name.
