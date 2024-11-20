@@ -98,7 +98,6 @@ command /getswords:
 
 ```yaml
 command /checkconditions:
-command /checkconditions:
     trigger:
         if SKICCheckConditions(player, tool of player) is true:
             send "&aYou can use your item!"
