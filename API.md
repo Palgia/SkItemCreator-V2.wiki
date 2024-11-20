@@ -59,8 +59,10 @@ SKICGetPermission(i: item)
 ```
 Get the permission associated with the item.
 
-## If the conditions are met
-Checks if an item can be used by the player. If your items has conditions, this function will check if they are met.   
+## If conditions are met
+Checks if an item can be used by the player. If your items has conditions, this function will check if they are met.
+If your item doesn't have any conditions, this function will always return true.      
+
 Returns true (can be used) or false.
 ```yaml
 SKICCheckConditions(p: player, i: item)
@@ -92,4 +94,14 @@ command /getswords:
             set {_item} to SKICGetItemFromID(loop-value)
             set slot {_l} of player's current inventory to {_item}
             add 1 to {_l}
+```
+
+```yaml
+command /checkconditions:
+command /checkconditions:
+    trigger:
+        if SKICCheckConditions(player, tool of player) is true:
+            send "&aYou can use your item!"
+        else:
+            send "&cYou can't use your item!
 ```
