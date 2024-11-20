@@ -88,6 +88,7 @@ conditions:
     comparator: ">="
     value: 5
 ```
+You can use **{value}** as a placeholder for your condition's value.  
 
 Now our condition works! 
 
