@@ -80,6 +80,30 @@ Give a kit to a player. Set **bypass** to **true** to bypass cooldown and permis
 SKICGiveKitToPlayer(p: player, kit: string, bypass: boolean)
 ```
 
+## Block is a custom block
+Returns true if block is a custom block
+```yaml
+SKICIsCustomBlock(block: block)
+```
+
+## Get ID of a block
+Returns the ID of the block
+```yaml
+SKICGetBlockID(block: block)
+```
+
+## Is item whitelisted
+Returns true if the given item can break the given custom block.
+```yaml
+SKICIsToolWhitelisted(item: item, block: block)
+```
+
+## Is item blacklisted
+Returns true if the given item can't break the given custom block.
+```yaml
+function SKICIsToolBlacklisted(item: item, block: block)
+```
+
 # API Examples
 
 ```yaml
