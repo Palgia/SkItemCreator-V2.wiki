@@ -5,7 +5,7 @@ If your item is a block you can customize its behaviors, drops, allowed tools an
 It's important to acknowledge some issues I can't resolve for now.
 * Custom block can't be pushed by pistons.
 * Please avoid using blocks that have certain physics (melt, leaves decay, gravity etc.) because these physics are not supported. Blocks will lost their NBT if they are changed by physics.
-* Explosions are supported by custom-blocks HOWEVER for unknown reasons explosions from Skript (using create explosion effect) can cause issues sometimes.
+* Explosions are supported by custom-blocks **HOWEVER** for unknown reasons explosions from Skript (using create explosion effect) can cause issues sometimes.
 
 # All options
 
