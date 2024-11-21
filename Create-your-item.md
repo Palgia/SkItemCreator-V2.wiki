@@ -389,3 +389,57 @@ custom-damage: 30~60
 
 You can display your custom damage in a lore with its placeholder. See more [here](https://github.com/Palgia/SkItemCreator-V2/wiki/Placeholders).
 You can change how custom damage is displayed in **config.yml**.
+
+# Spawner
+If your item is a SPAWNER, you can change its content.
+
+```yaml
+spawner:
+  entity: spider
+  id: "my-spawner"
+  delay: 2
+  max-nearby-entities: 10
+  required-player-range: 16
+  spawn-count: 1
+  max-spawn-delay: 10
+  min-spawn-delay: 5
+```
+
+# Damage resistant
+See all damage tags here: https://minecraft.wiki/w/Tag#Damage_type_tags
+```yaml
+damage-resistant: "#is_fire"
+```
+This example will make your item immune to fire, like netherite armor.
+
+# Consumable
+```yaml
+  consumable-seconds: 2.5
+  #[OPTIONAL] Default to 'eat'
+  animation: brush
+  #[OPTIONAL] Default to 'entity.generic.eat'
+  sound: entity.pig.hurt
+  #[OPTIONAL] Default to true
+  has-particles: false
+```
+
+# Can break
+Only works with adventure gamemode.
+```yaml
+can-break:
+  blocks:
+  - "oak_log"
+```
+
+# Block state
+```yaml
+block-state:
+  type: facing
+  value: north
+```
+
+# Glider
+```yaml
+glider: true
+```
+Setting glider to true will give your item the same physics from elytras.
