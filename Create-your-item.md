@@ -445,3 +445,25 @@ block-state:
 glider: true
 ```
 Setting glider to true will give your item the same physics from elytras.
+
+# Custom block
+If your item is a block you can customize its behaviors. See more here.
+```yaml
+custom-block:
+  self-drop: true
+  clear-natural-drops: true
+  immune-to-explosions: true
+  drops:
+    - GUNPOWDER
+  whitelisted-tools:
+    - DIAMOND_PICKAXE
+    - custom-pickaxe
+  blacklisted-tools:
+    - IRON_PICKAXE
+  skript:
+    1:
+      event: BREAK
+      execute:
+      - create fake explosion at event-block
+      - spawn 6 silverfish at event-block
+```
