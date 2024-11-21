@@ -104,6 +104,7 @@ hide-stat-lore: true
 Apply vanilla enchantments to your item.
 
 ```yaml
+enchants:
   - "sharpness:4"
   - "efficiency:2"
 ```
