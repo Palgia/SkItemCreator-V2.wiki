@@ -447,7 +447,7 @@ glider: true
 Setting glider to true will give your item the same physics from elytras.
 
 # Custom block
-If your item is a block you can customize its behaviors. See more here.
+If your item is a block you can customize its behaviors. See more [here](https://github.com/Palgia/SkItemCreator-V2/wiki/Custom-blocks#-known-issues).
 ```yaml
 custom-block:
   self-drop: true
