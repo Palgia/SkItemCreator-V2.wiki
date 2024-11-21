@@ -17,6 +17,7 @@ This is an upgrade from SkItemCreator V1.
 * Armor sets
 * Custom conditions
 * Custom crafts
+* Custom kits
 * Fully customizable
 * Full API
 * Commands and admin GUI (/skic gui)
