@@ -68,6 +68,17 @@ Returns true (can be used) or false.
 SKICCheckConditions(p: player, i: item)
 ```
 
+## Get items inside a kit
+Returns all items inside a kit. Does not trigger sound, messages etc.
+```yaml
+SKICReturnKitItems(kit: string)
+```
+
+## Send a kit to a player
+Give a kit to a player. Set **bypass** to **true** to bypass cooldown and permission.
+```yaml
+SKICGiveKitToPlayer(p: player, kit: string, bypass: boolean)
+```
 
 # API Examples
 
