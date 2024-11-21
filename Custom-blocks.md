@@ -1,7 +1,7 @@
 # Get started
 If your item is a block you can customize its behaviors, drops, allowed tools and more!
 
-# ⚠ Know issues
+# ⚠ Known issues
 It's important to acknowledge some issues I can't resolve for now.
 * Custom block can't be pushed by pistons.
 * Please avoid using blocks that have certain physics (melt, leaves decay, gravity etc.) because these physics are not supported. Blocks will lost their NBT if they are changed by physics.
