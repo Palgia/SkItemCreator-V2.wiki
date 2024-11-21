@@ -415,6 +415,7 @@ This example will make your item immune to fire, like netherite armor.
 
 # Consumable
 ```yaml
+consumable:
   consumable-seconds: 2.5
   #[OPTIONAL] Default to 'eat'
   animation: brush
