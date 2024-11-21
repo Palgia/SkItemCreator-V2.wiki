@@ -14,6 +14,7 @@ The main command of SkItemCreatorV2 is **/skitemcreator**.
 |/skic gui | Shows the admin gui with all items. |
 |/skic import <id> | Imports the item you hold in the admin GUI. |
 |/skic delete <id> | Deletes an imported item. |
+|/skic getkit <kit> | Gives you a kit |
 
 ## Import items
 
