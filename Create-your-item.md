@@ -95,6 +95,7 @@ stats:
 Use the API or use /skic randomgen <id> to get an item with randomized stats amounts.
 
 You can use **hide-stat-lore** to hide the stats in the lore. You can show them manually with the stat placeholder. See more here.
+**NOTE: If your item can be random generated, set hide-stat-lore to true AND write the placeholders in the lore.**
 
 ```yaml
 hide-stat-lore: true
